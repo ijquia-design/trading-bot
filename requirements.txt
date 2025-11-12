@@ -1,0 +1,9 @@
+pandas
+numpy
+python-dotenv
+ccxt
+jupyter
+flask
+flask-cors
+sqlalchemy
+alembic
